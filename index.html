@@ -1,0 +1,16 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADM Store | Ricoh Copier</title><link rel="icon" href="images/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script></head><body>
+<header class="top"><img src="images/logo.jpg" alt="ADM Store"><nav><a href="#products" data-t="products"></a><a href="#contact" data-t="contact"></a><button class="ghost" id="lang"></button></nav></header>
+<div class="hero" id="hero"><div class="hero-in"><img src="images/logo.jpg" alt="ADM Store Ricoh Copier"><h1 data-t="heroT"></h1><p data-t="heroS"></p><a class="btn" href="#products" data-t="browse"></a></div></div>
+<section id="products"><h2 data-t="products"></h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div></section>
+<section id="contact" class="contact"><h2 data-t="contact"></h2><div class="cbox" id="cbox"></div></section>
+<footer>© ADM Store – Eng. Mohamed Mohsen</footer>
+<div class="modal" id="modal"><div class="mbox"><button class="x ghost" id="close">✕</button>
+<div><div class="stage" id="stage"><model-viewer id="mv" camera-controls auto-rotate shadow-intensity="1" exposure="1.1" touch-action="pan-y" alt="3D printer"></model-viewer><div class="box" id="box">
+<div class="f front"><img id="imgF" alt=""><div id="hsF"></div></div><div class="f back"><img id="imgB" alt=""><div id="hsB"></div></div>
+<div class="f side right"><i></i></div><div class="f side left"><i></i></div><div class="f topf"><i></i></div></div></div>
+<p class="hint" data-t="drag"></p><div id="tip"></div>
+<div class="vbar"><button id="vOut" data-t="out"></button><button id="vIn" data-t="in"></button><button class="ghost" id="vAuto" data-t="rot"></button></div></div>
+<div><h2 id="mName" style="text-align:start"></h2><p id="mDesc"></p><ul id="mSpecs"></ul><h3 data-t="guide"></h3><ul class="guide" id="mGuide"></ul><a class="btn" id="mWa" target="_blank" data-t="ask"></a></div>
+</div></div><script src="app.js"></script></body></html>

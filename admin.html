@@ -1,0 +1,25 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Admin | ADM Store</title><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<style>.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.2rem;margin-bottom:1rem}label{display:block;font-weight:700;margin:.6rem 0 .2rem}
+input,select,textarea{width:100%;font:inherit;padding:.5rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}textarea{min-height:110px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}@media(max-width:700px){.row{grid-template-columns:1fr}}
+.item{display:flex;align-items:center;gap:.8rem;padding:.5rem 0;border-bottom:1px solid var(--line)}.item img{width:60px;height:60px;object-fit:contain;background:#fff;border-radius:8px}.item b{flex:1}
+#hsWrap{position:relative;max-width:420px;margin:.5rem auto;cursor:crosshair}#hsWrap img{width:100%;display:block;background:#fff;border-radius:8px}
+#status{position:sticky;top:0;z-index:4;text-align:center;font-weight:700;padding:.4rem;background:var(--bg)}.hidden{display:none}</style></head><body>
+<section><h1>ADM Store – Admin</h1><div id="status"></div>
+<div class="panel" id="login"><h2>Sign in</h2><p>Enter your GitHub details once on this device (see README).</p>
+<div class="row"><div><label>GitHub username</label><input id="owner" autocomplete="off" spellcheck="false"></div><div><label>Repository name</label><input id="repo" autocomplete="off" spellcheck="false"></div></div>
+<div class="row"><div><label>Branch</label><input id="branch" autocomplete="off" spellcheck="false" value="main"></div><div><label>Token</label><input id="token" type="password" autocomplete="new-password"></div></div><br><button id="go">Sign in</button></div>
+<div id="app" class="hidden">
+<div class="panel"><h2>Contact details</h2><div class="row"><div><label>Phone number</label><input id="c_phone"></div><div><label>WhatsApp number (as shown on site)</label><input id="c_whatsapp"></div></div>
+<label>WhatsApp international number, no + (e.g. 2010xxxxxxxx)</label><input id="c_waIntl"><div class="row"><div><label>Address (Arabic)</label><input id="c_address_ar"></div><div><label>Address (English)</label><input id="c_address_en"></div></div><br><button id="saveC">Save contact details</button></div>
+<div class="panel"><h2>Products</h2><div id="list"></div><br><button id="add">+ Add new product</button> <a class="btn ghost" href="./" target="_blank">Open website</a></div>
+<div class="panel hidden" id="form"><h2>Edit product</h2>
+<div class="row"><div><label>Machine name</label><input id="f_name"></div><div><label>Type</label><select id="f_category"><option value="mfp">Copier</option><option value="color">Color printer</option><option value="mono">Black & white printer</option></select></div></div>
+<div class="row"><div><label>Description (Arabic)</label><input id="f_desc_ar"></div><div><label>Description (English)</label><input id="f_desc_en"></div></div>
+<div class="row"><div><label>Specs in Arabic (one per line)</label><textarea id="f_specs_ar"></textarea></div><div><label>Specs in English (one per line)</label><textarea id="f_specs_en"></textarea></div></div>
+<div class="row"><div><label>Outside photo</label><input type="file" accept="image/*" id="upOut"></div><div><label>Inside photo (optional)</label><input type="file" accept="image/*" id="upIn"></div></div><label>Real 3D model (.glb file, optional)</label><input type="file" accept=".glb" id="upGlb">
+<h3>Button and part points</h3><p>Choose a photo, then click on a button or part to add an explanation. Click a point to delete it. On the 3D model: drag to turn it, double-click on a part to add a point.</p>
+<div><button class="ghost" id="hOut">Outside</button> <button class="ghost" id="hIn">Inside</button> <button class="ghost" id="h3d">3D model</button></div>
+<div id="hsWrap"><img id="hsImg" alt=""><model-viewer id="amv" camera-controls hidden style="width:100%;height:380px;background:#fff;border-radius:8px"></model-viewer></div><br><button id="saveP">Save product</button> <button class="ghost" id="cancel">Cancel</button></div>
+</div></section><script src="admin.js"></script></body></html>
